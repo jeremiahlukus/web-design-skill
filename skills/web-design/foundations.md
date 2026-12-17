@@ -10,8 +10,10 @@ Sources are in `sources.md`. Where a number is practice, not a standard, it says
 - **It must hold from 320 px to 1920 px** with no horizontal scroll (floor 3). At very wide
   screens the container is capped and centred (common: 1100 to 1280 px for a page, up to
   about 1440 for an app); the gutters grow, the columns do not multiply.
-- **Running text is 45 to 75 characters wide**, 66 ideal: `max-inline-size: 66ch`. Never a
-  paragraph across the full container.
+- **Running text is 45 to 75 characters wide**, 66 ideal. Do not trust `66ch` to give it:
+  `ch` is the width of a zero, wider than an average letter, so `66ch` renders about 80 to
+  90 characters. Use about `34rem` for 17 px body text (or roughly `52ch`), then count the
+  characters on a rendered line. Never a paragraph across the full container.
 - **Spacing scale**: 2, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. Nothing off it. Related
   things are closer than unrelated things, always. More space above a heading than below
   it (about twice). Sections are separated generously (common: 96 to 128 px on desktop, 48
@@ -54,7 +56,8 @@ Sources are in `sources.md`. Where a number is practice, not a standard, it says
   good-looking choice and the right one when nothing external may load. A typeface is
   chosen for the subject, not out of habit: Inter everywhere with nothing else is the
   default tell.
-- **Web fonts**, when used: self-hosted WOFF2, subset, at most two files preloaded
+- **Web fonts**, when used: self-hosted, subset, WOFF2 (a subset TTF of 20 to 40 KB is
+  acceptable when no converter is at hand; say which was shipped), at most two files preloaded
   (`<link rel="preload" as="font" type="font/woff2" crossorigin>`), `font-display: swap`
   or `optional`, and a fallback matched with `size-adjust` so text does not jump. Every
   weight and style used is loaded, or `font-synthesis: none`: no faux bold or italic.

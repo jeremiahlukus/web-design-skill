@@ -28,7 +28,7 @@ The kind sets how bold it may be. Decide before anything else.
 
 | Kind | The visitor | What leads |
 |---|---|---|
-| **Persuade** (landing, product home, pricing) | decides and acts | one clear offer, real proof, a point of view. The most room for character. |
+| **Persuade** (landing, product home, pricing, a portfolio or a page selling someone's services) | decides and acts | one clear offer, real proof, a point of view. The most room for character. |
 | **Read** (docs, support, articles, policies) | wants to understand | structure and typography. Quiet. |
 | **Operate** (web app, dashboard, settings, tools) | gets a task done | consistency, density, speed, every state. Familiar patterns earn their place. |
 
@@ -107,7 +107,14 @@ page? Squint: does the hierarchy survive? Remove one thing. Then run `review.md`
 `code.md` that needs none, and reason through each width from the CSS. A page nobody has
 seen is reported as not seen.
 
-### 6. Report
+### 6. Have someone else review it
+
+You cannot review your own page: you know what it was meant to say. When you can, hand the
+live page and `review.md` to a reviewer who did not build it (another agent with no
+history of the work is enough), ask it to be hard on the page, fix what it finds, and send
+it back until it clears the bar. Report its scores, not your own.
+
+### 7. Report
 
 The screenshots or the statement that there are none, the audit score from `review.md`,
 what was tried and rejected, what was assumed, and **what still looks weak**.
@@ -119,18 +126,18 @@ Everything else is judgement. A page that breaks one of these is not finished.
 1. Text contrast is at least 4.5:1 (3:1 for text of 24 px or more, or 18.66 px bold, and for icons and control outlines that carry meaning), in light and in dark. Placeholders count as text.
 2. Everything works with the keyboard alone, in a sensible order, with a visible focus ring that nothing covers, and focus can always leave.
 3. No horizontal scrolling and nothing cut off from 320 pixels wide to 1920, and at 200% zoom.
-4. Every image has `width` and `height` (or an aspect ratio), and `alt` text that says what it is for; decoration has `alt=""`.
+4. Every image has `width` and `height` (or an aspect ratio) and a container that holds its space before it loads, and `alt` text that says what it is for; decoration has `alt=""`.
 5. Every form field has a visible label above it. A placeholder is never the label.
 6. One `h1`, headings in order with none skipped, landmarks (`header`, `nav`, `main`, `footer`), a `lang` on `html`, and a page title that names the page.
 7. Links are `<a href>` and look like links; actions are `<button>`; nothing clickable is a `div`.
-8. Touch targets are at least 44 x 44 px on a phone (24 x 24 for a dense desktop control), with space between.
+8. Touch targets are at least 44 x 44 px on a phone (24 x 24 for a dense desktop control), with space between. A link inside a sentence of running text is exempt; a link standing alone is not.
 9. Colour is never the only signal; hover is never the only way to something.
 10. Reduced motion is honoured: under `prefers-reduced-motion` nothing slides, zooms, parallaxes or loops. Nothing flashes more than three times a second. Scrolling is never taken over.
 11. The main content of the first screen is in the HTML and does not shift as the page loads: no layout shift from late images, fonts or banners.
 12. No invented numbers, testimonials, reviews, logos or customer counts, and no form or button that pretends to have done something it has not.
 13. No dark patterns: the price and any recurring charge are shown before the action, nothing is pre-selected in the seller's favour, no fake urgency or scarcity, declining is as easy and as neutrally worded as accepting, no pop-up on arrival.
 14. No tracking, analytics or third-party resource without a stated reason, and nothing non-essential stored before the visitor agrees.
-15. Colour, type, spacing, radius and motion come from tokens declared once; no literal values scattered through the CSS. Never `transition: all`.
+15. Colour, type, spacing, radius, widths and measures, and motion come from tokens declared once, including the colours used in print; no literal values scattered through the CSS. The only literals outside the token blocks are breakpoints in media queries (which cannot read a token), unitless numbers and `0`. Never `transition: all`.
 
 ## When rules conflict
 

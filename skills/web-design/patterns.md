@@ -31,6 +31,25 @@ Vercel, the FTC and the UK ICO).
 - No pop-up on arrival, no auto-rotating carousel (each message is seen a fifth of the
   time and reads as an advert), no chat bubble over the content.
 
+## A portfolio or a page selling someone's services (Persuade)
+
+The offer is a person. The same questions apply, translated:
+
+- **What it is**: the name may be the headline, if the line beside it says what the person
+  does and that they can be hired. A name alone answers nothing.
+- **Show the product**: the work itself, on the first screen. Real screenshots, real
+  links, what the person did on each (author, contributor, what changed because of them).
+  Lead with two or three pieces; group the rest; cut what a client would not care about.
+- **The price**: how to engage. A rate or an engagement model, how much time is available
+  and when, where the person is and in what time zone. A sceptical client leaves without
+  them. If these have not been supplied, say they are missing; do not invent them.
+- **Proof**: outcomes for clients, numbers with what they count and as of when, a face.
+  Figures that go stale (star counts, user counts) are dated or left out.
+- **The action**: an email link alone does nothing on a machine with no mail program. Show
+  the address as text as well, on the first screen and at the end.
+- Say each fact once. A portfolio repeats the employer, the title and the count of things
+  shipped in every section if nobody stops it.
+
 ## A reading page (Read)
 
 - A clear title, a one-paragraph summary, then headings that work as a table of contents.

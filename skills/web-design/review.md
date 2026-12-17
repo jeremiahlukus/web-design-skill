@@ -36,6 +36,10 @@ Score each dimension 0 to 4 with one line of evidence. Report the table.
 | **Words and honesty** | buzzwords, invented proof | plain | specific, true, the visitor's language, nothing manipulative |
 | **Craft and character** | the template | tidy but generic | could belong to no other product; every detail meant |
 
+Scores 1 and 3 sit between the anchors: 1 is "mostly failing, with something right", 3 is
+"right, with two or three things a careful visitor would notice". Give 4 only when you
+looked for a problem and found none.
+
 An item that cannot apply (dark mode on a page that deliberately has one theme, forms on a
 page with none) is "not applicable"; score the dimension on the rest.
 
@@ -156,6 +160,8 @@ In this order:
 2. The score table, ten dimensions with one line of evidence each, and the total.
 3. The fifteen floor rules, each: holds, broken (file and line), or could not tell.
 4. Findings, most serious first, tagged P0 to P3, twelve at most.
-5. The generic-page tells found.
-6. Defaults the project overrides by decision, with where it was decided.
-7. What was not checked, and what still looks weak.
+5. What the heuristics and the five visitors turned up that the findings do not already say.
+6. The generic-page tells found.
+7. Defaults the project overrides by decision, with where it was decided.
+8. What is missing because only the site's owner can supply it (a rate, an outcome, a source for a number).
+9. What was not checked, and what still looks weak.

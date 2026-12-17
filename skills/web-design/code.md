@@ -24,7 +24,11 @@ rules are about what reaches the browser, and hold whatever produced it.
 - A skip link first: `<a class="skip" href="#main">Skip to main content</a>`, visible on
   focus.
 - Images: `alt` says what the image is *for*; `alt=""` for decoration; an image inside a
-  link describes the destination. Always `width` and `height`.
+  link describes the destination. Always `width` and `height`, and a container with a
+  definite width: `width` and `height` only reserve space when the box they scale into has
+  one. A grid or flex item that shrink-wraps its lazy images is zero-sized until they load.
+- An accessible name contains the visible text: an `aria-label` on a link that reads
+  "GitHub" starts with "GitHub".
 - Icon-only controls have a name (`aria-label` or visually hidden text). Decorative SVG is
   `aria-hidden="true"`. Nothing focusable is ever `aria-hidden`.
 - Status changes that do not move focus are announced: `role="status"` (polite) or
@@ -74,7 +78,11 @@ rules are about what reaches the browser, and hold whatever produced it.
 - **Hover**: `@media (hover: hover) { a:hover { ... } }`.
 - `transition: <property> var(--dur) var(--ease-out)` naming the property; never `all`.
 - Layout with grid and flex and `gap`; `minmax(0, 1fr)`; logical properties.
-- Print: a readable page comes out of `@media print` (hide navigation, black on white).
+- Print: a readable page comes out of `@media print`. Re-value the colour tokens there
+  (black on white) so headings, links and anything set in a light text token do not print
+  invisibly; hide navigation and buttons.
+- Literals: breakpoints in media queries cannot read a token and stay literal. Everything
+  else, including widths, measures, `z-index` steps you reuse and print colours, is a token.
 
 ## Speed
 
@@ -107,6 +115,7 @@ less.** A second of delay costs visitors; faster pages measurably sell more.
 - `<link rel="canonical">` when a page has more than one address.
 - Open Graph: `og:title`, `og:description`, `og:url`, `og:image` at 1200 x 630, and
   `twitter:card` = `summary_large_image`.
+- `robots.txt` naming a `sitemap.xml` that lists every page meant to be found.
 - A favicon (SVG plus a PNG fallback), an `apple-touch-icon`, `theme-color` matching the
   surface in each scheme.
 - `noindex` for anything not meant to be found (a prototype, a preview).
@@ -130,7 +139,10 @@ less.** A second of delay costs visitors; faster pages measurably sell more.
   external host contacted.
 - Words: count the words on the first screen; search for the banned words and for
   placeholder content.
-- Links: every internal link resolves; every external link is `https`.
+- Links: every internal link resolves; every external link is `https` and answers (a 403
+  to a script from a site that blocks robots is not a broken link).
+- Print: the colour tokens are re-valued for paper and the text tokens meet contrast there.
+- Search: structured data parses; titles are unique; the sitemap lists only real pages.
 - Validate the HTML if a validator is available.
 
 **With a browser** (do these whenever one is available):
@@ -143,6 +155,8 @@ less.** A second of delay costs visitors; faster pages measurably sell more.
 - Reduced motion on; forced colours on.
 - No horizontal scrollbar at any width (`document.documentElement.scrollWidth` equals
   `clientWidth`).
+- A cold load with the cache off and the network slowed: does anything jump as images and
+  fonts arrive? Scroll the whole page and compare its height before and after.
 - Lighthouse or equivalent for LCP, CLS, accessibility; an automated accessibility scan
   (it catches about a third of problems: it does not replace the keyboard pass).
 - A screen reader reads the page title, landmarks, headings and the form in a sensible
