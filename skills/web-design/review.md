@@ -32,11 +32,12 @@ Score each dimension 0 to 4 with one line of evidence. Report the table.
 | **Accessibility** | unusable by keyboard or screen reader | partial | keyboard, focus, labels, contrast, zoom, reduced motion all hold |
 | **Responsive** | breaks off desktop | works at common widths | holds from 320 to 1920 and at 200% zoom |
 | **Speed and weight** | megabytes, shifting layout | acceptable | first content fast, nothing shifts, little or no script |
-| **States and interaction** | happy path only | most states | hover, focus, active, disabled, loading, empty, error all designed |
+| **States and interaction** | happy path only | most states | every state the page has is designed: on a static page that is hover, focus, pressed and visited for links and buttons; with forms or data, also disabled, loading, empty and error |
 | **Words and honesty** | buzzwords, invented proof | plain | specific, true, the visitor's language, nothing manipulative |
 | **Craft and character** | the template | tidy but generic | could belong to no other product; every detail meant |
 
-Scores 1 and 3 sit between the anchors: 1 is "mostly failing, with something right", 3 is
+When a page holds at every width tested but lays out poorly in between, that is a
+Hierarchy finding, not a Responsive one. Scores 1 and 3 sit between the anchors: 1 is "mostly failing, with something right", 3 is
 "right, with two or three things a careful visitor would notice". Give 4 only when you
 looked for a problem and found none.
 
@@ -67,7 +68,9 @@ preview (title, description, image) say what the page says today?
 Every number, date, role and "I did this" on the page is checked against a public source
 where one exists: the store listing, the repository's history, the package registry. A
 claim that was true once and later undone (a feature added and then reverted) is the kind
-a client finds. What cannot be checked is listed as such.
+a client finds. The page's own links count as sources: a figure on the page that the
+linked store listing or product site contradicts or makes look inflated is a finding for
+the owner to settle, even if it may be true. What cannot be checked is listed as such.
 
 ## 5. Nielsen's ten heuristics
 
@@ -89,7 +92,8 @@ design; help recognising and recovering from errors; help and documentation.
 
 ## 7. Tells of a generic or generated page
 
-Each one found is fixed or justified in the report.
+Each one found is fixed or justified in the report. A look the owner chose on purpose is
+still named here, marked "by decision", so the owner sees it reads as a familiar one.
 
 **Structure**
 - Centred hero, then three identical feature cards, then a call to action, then a
@@ -138,7 +142,7 @@ Each one found is fixed or justified in the report.
 **Content**
 - [ ] What it is, who for, and the action on the first screen
 - [ ] Real words at real length; no placeholder or invented proof
-- [ ] Price and recurring charges shown before the action
+- [ ] Price and recurring charges shown before the action (unless the owner has decided not to publish one: list it as by decision)
 - [ ] Contact, privacy and terms reachable
 
 **Structure**

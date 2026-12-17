@@ -131,7 +131,7 @@ Everything else is judgement. A page that breaks one of these is not finished.
 5. Every form field has a visible label above it. A placeholder is never the label.
 6. One `h1`, headings in order with none skipped, landmarks (`header`, `nav`, `main`, `footer`), a `lang` on `html`, and a page title that names the page.
 7. Links are `<a href>` and look like links; actions are `<button>`; nothing clickable is a `div`.
-8. Touch targets are at least 44 x 44 px on a phone (24 x 24 for a dense desktop control), with space between. A link inside a sentence of running text is exempt; a link standing alone is not.
+8. Touch targets are at least 44 x 44 px on a phone (24 x 24 for a dense desktop control), with space between. A link inside a line of running text (a sentence, or a "label: link" line in a list) is exempt; a link standing alone is not.
 9. Colour is never the only signal; hover is never the only way to something.
 10. Reduced motion is honoured: under `prefers-reduced-motion` nothing slides, zooms, parallaxes or loops. Nothing flashes more than three times a second. Scrolling is never taken over.
 11. The main content of the first screen is in the HTML and does not shift as the page loads: no layout shift from late images, fonts or banners.

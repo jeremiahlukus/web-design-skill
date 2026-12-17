@@ -18,8 +18,8 @@ rules are about what reaches the browser, and hold whatever produced it.
   use ARIA average more errors than pages that do not.
 - **Landmarks**: `header`, `nav`, `main` (one), `footer`; `aside`, `search` where they
   apply. Label a `nav` when there is more than one (`aria-label="Footer"`).
-- **Headings**: one `h1` that matches the page title, then `h2`, `h3` in order, none
-  skipped, none chosen for its size.
+- **Headings**: one `h1` that says what the page title leads with (the title may add a
+  descriptor after it), then `h2`, `h3` in order, none skipped, none chosen for its size.
 - `<html lang="en">`. `<title>` unique and descriptive, about 60 characters or it is cut
   off in search results, the site name after a delimiter.
 - A skip link first: `<a class="skip" href="#main">Skip to main content</a>`, visible on
