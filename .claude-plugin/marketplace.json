@@ -1,0 +1,20 @@
+{
+  "name": "web-design-skill",
+  "owner": {
+    "name": "Jeremiah Parrack"
+  },
+  "metadata": {
+    "description": "A design skill for websites built by coding agents: eleven principles as questions, a method, a 15-rule floor that is never waived, patterns, HTML and CSS checks, and a scored review. Plain Markdown.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "web-design",
+      "source": "./",
+      "description": "Design method and rules for websites: landing pages, docs, small web apps. Foundations, patterns, code with checks, and a scored review",
+      "skills": [
+        "./skills/web-design"
+      ]
+    }
+  ]
+}
