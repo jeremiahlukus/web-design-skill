@@ -126,7 +126,7 @@ Everything else is judgement. A page that breaks one of these is not finished.
 
 1. Text contrast is at least 4.5:1 (3:1 for text of 24 px or more, or 18.66 px bold, and for icons and control outlines that carry meaning), in light and in dark. Placeholders count as text.
 2. Everything works with the keyboard alone, in a sensible order, with a visible focus ring that nothing covers, and focus can always leave.
-3. No horizontal scrolling and nothing cut off from 320 pixels wide to 1920, and at 200% zoom.
+3. No horizontal scrolling, nothing cut off, and no text squeezed into a column too narrow to read (a word broken mid-way, a line of a dozen characters) from 320 pixels wide to 1920, and at 200% zoom.
 4. Every image has `width` and `height` (or an aspect ratio) and a container that holds its space before it loads, and `alt` text that says what it is for; decoration has `alt=""`.
 5. Every form field has a visible label above it. A placeholder is never the label.
 6. One `h1`, headings in order with none skipped, landmarks (`header`, `nav`, `main`, `footer`), a `lang` on `html`, and a page title that names the page.

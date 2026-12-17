@@ -20,7 +20,8 @@ rules are about what reaches the browser, and hold whatever produced it.
   apply. Label a `nav` when there is more than one (`aria-label="Footer"`).
 - **Headings**: one `h1` that matches the page title, then `h2`, `h3` in order, none
   skipped, none chosen for its size.
-- `<html lang="en">`. `<title>` unique and descriptive, the site name after a delimiter.
+- `<html lang="en">`. `<title>` unique and descriptive, about 60 characters or it is cut
+  off in search results, the site name after a delimiter.
 - A skip link first: `<a class="skip" href="#main">Skip to main content</a>`, visible on
   focus.
 - Images: `alt` says what the image is *for*; `alt=""` for decoration; an image inside a
@@ -160,6 +161,8 @@ less.** A second of delay costs visitors; faster pages measurably sell more.
 - Reduced motion on; forced colours on.
 - No horizontal scrollbar at any width (`document.documentElement.scrollWidth` equals
   `clientWidth`).
+- Measure the narrowest block of text at 320 px: a paragraph or heading under about
+  12rem wide beside a fixed-width image is broken, even though nothing overflows. Stack it.
 - Measure every link and button on every page, the 404 included: list any that stand
   alone and are under 44 px on a phone width. No static check finds these.
 - A cold load with the cache off and the network slowed: does anything jump as images and

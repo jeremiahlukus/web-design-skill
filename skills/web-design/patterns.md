@@ -106,7 +106,9 @@ The offer is a person. The same questions apply, translated:
 ## Navigation, header, footer
 
 - The header: a wordmark that links home, the few top-level places, the one action. On a
-  phone show up to four links visibly; a menu button only for more. It is a `nav` with a
+  phone it is one row: show as many links as fit beside the wordmark (often just the
+  action) and put the full set in the footer, on every page; a menu button only when the
+  site has more places than a footer can hold. It is a `nav` with a
   label when there is more than one.
 - The current place is marked (`aria-current="page"`), by more than colour.
 - Breadcrumbs for three or more levels: hierarchy, starting at Home, the current page last

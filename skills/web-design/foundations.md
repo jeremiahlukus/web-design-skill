@@ -45,7 +45,8 @@ Sources are in `sources.md`. Where a number is practice, not a standard, it says
 - **Body 16 to 19 px** (GOV.UK uses 19), never below 16 on a phone. Small print no smaller
   than 12 px. Line height 1.5 for body (1.3 to 1.45 for larger text, about 1.05 to 1.2 for
   big headings), set without units.
-- **A scale of five or six sizes**, each with its line height, as tokens. Common ratios
+- **A scale of five or six sizes**, each with its line height, as tokens. A fluid size
+  counts as one; a one-off size for a single element counts too, so fold it into the scale. Common ratios
   1.2 to 1.333. Fluid headings with `clamp(min, preferred, max)`, never `vw` alone (it
   defeats zoom). An example: body 1rem, lead 1.25rem, h3 1.5rem, h2 clamp(1.75rem, 3vw,
   2.5rem), h1 clamp(2.25rem, 5vw, 4rem).
