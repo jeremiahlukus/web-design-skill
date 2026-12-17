@@ -57,7 +57,7 @@ Sources are in `sources.md`. Where a number is practice, not a standard, it says
   chosen for the subject, not out of habit: Inter everywhere with nothing else is the
   default tell.
 - **Web fonts**, when used: self-hosted, subset, WOFF2 (a subset TTF of 20 to 40 KB is
-  acceptable when no converter is at hand; say which was shipped), at most two files preloaded
+  acceptable when no converter is at hand; say which was shipped), only the files the first screen needs preloaded (three at most)
   (`<link rel="preload" as="font" type="font/woff2" crossorigin>`), `font-display: swap`
   or `optional`, and a fallback matched with `size-adjust` so text does not jump. Every
   weight and style used is loaded, or `font-synthesis: none`: no faux bold or italic.

@@ -21,6 +21,7 @@ others, and four published design skills (`sources.md`).
 | `patterns.md` | the page has a hero, navigation, pricing, a form, a table, a dialog, a footer, states, or is one of the page kinds below |
 | `code.md` | before writing HTML and CSS: semantics, tokens, accessibility, speed, metadata, and the checks that prove them |
 | `review.md` | before you report: the scored audit, the heuristics, the generic-page tells, the delivery checklist |
+| `sources.md` | only if you need to know where a rule comes from |
 
 ## What kind of page is it?
 
@@ -99,7 +100,7 @@ framework, font, script or image is added without a reason you could say aloud.
 ### 5. Look at it
 
 Design is not done until it has been seen rendered. With a browser: at 320, 768, 1280 and
-1920 pixels wide, light and dark, with the keyboard only, at 200% zoom, and with motion
+1920 pixels wide, in each theme the page has, with the keyboard only, at 200% zoom, and with motion
 reduced. Look as a designer: what does the eye land on first, and is that the point of the
 page? Squint: does the hierarchy survive? Remove one thing. Then run `review.md`.
 
@@ -137,7 +138,7 @@ Everything else is judgement. A page that breaks one of these is not finished.
 12. No invented numbers, testimonials, reviews, logos or customer counts, and no form or button that pretends to have done something it has not.
 13. No dark patterns: the price and any recurring charge are shown before the action, nothing is pre-selected in the seller's favour, no fake urgency or scarcity, declining is as easy and as neutrally worded as accepting, no pop-up on arrival.
 14. No tracking, analytics or third-party resource without a stated reason, and nothing non-essential stored before the visitor agrees.
-15. Colour, type, spacing, radius, widths and measures, and motion come from tokens declared once, including the colours used in print; no literal values scattered through the CSS. The only literals outside the token blocks are breakpoints in media queries (which cannot read a token), unitless numbers and `0`. Never `transition: all`.
+15. Colour, type, spacing, radius, widths and measures, and motion come from tokens declared once, including the colours used in print; no literal values scattered through the CSS. The only literals outside the token blocks are breakpoints in media queries (which cannot read a token), unitless numbers, `0`, percentages and `fr`. Never `transition: all`.
 
 ## When rules conflict
 
