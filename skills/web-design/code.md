@@ -119,7 +119,12 @@ less.** A second of delay costs visitors; faster pages measurably sell more.
 - A favicon (SVG plus a PNG fallback), an `apple-touch-icon`, `theme-color` matching the
   surface in each scheme.
 - `noindex` for anything not meant to be found (a prototype, a preview).
-- Structured data only for what is visibly on the page.
+- Structured data only for what is visibly on the page: no price the page does not show,
+  no profile it does not link.
+- The words people would search for are in the visible text (the opening line, a
+  heading), not only in the title.
+- The share image says what the page says now. It is the first thing a client sees when
+  the link is sent to them, and it goes stale without anyone noticing.
 
 ## Checks
 
@@ -155,6 +160,8 @@ less.** A second of delay costs visitors; faster pages measurably sell more.
 - Reduced motion on; forced colours on.
 - No horizontal scrollbar at any width (`document.documentElement.scrollWidth` equals
   `clientWidth`).
+- Measure every link and button on every page, the 404 included: list any that stand
+  alone and are under 44 px on a phone width. No static check finds these.
 - A cold load with the cache off and the network slowed: does anything jump as images and
   fonts arrive? Scroll the whole page and compare its height before and after.
 - Lighthouse or equivalent for LCP, CLS, accessibility; an automated accessibility scan

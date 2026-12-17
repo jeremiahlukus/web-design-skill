@@ -49,6 +49,20 @@ The offer is a person. The same questions apply, translated:
   the address as text as well, on the first screen and at the end.
 - Say each fact once. A portfolio repeats the employer, the title and the count of things
   shipped in every section if nobody stops it.
+- **Order**: the work, then what the person takes on, then the rest. A client who has seen
+  the work asks "does this person do what I need" next; do not make them scroll past the
+  biography to find out.
+- **A full-time job** is said once, in the About text, not on the first screen, where it
+  raises "when would they do my work" before the work has been seen.
+- **What the person chooses not to publish** (a rate, hours, a location) is their
+  decision: list it as "by decision", do not hint at it, and do not count it against the
+  page.
+- **On a phone** the first screen holds the name, what the person does and the action; the
+  work may begin just below it. Keep the header to one row there.
+- Dates make new work honest: "new this month" beside an app with no ratings yet reads
+  better than "shipped" beside one with a thousand users.
+- When open source is the proof, say what the person did on each project. A rank among
+  contributors is true and still reads as inflation when the commit counts are small.
 
 ## A reading page (Read)
 

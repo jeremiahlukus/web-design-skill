@@ -41,7 +41,9 @@ Scores 1 and 3 sit between the anchors: 1 is "mostly failing, with something rig
 looked for a problem and found none.
 
 An item that cannot apply (dark mode on a page that deliberately has one theme, forms on a
-page with none) is "not applicable"; score the dimension on the rest.
+page with none) is "not applicable"; score the dimension on the rest. A departure the
+project made by decision, and content its owner has chosen not to publish, do not lower a
+score: list them and move on. Content that is simply missing does.
 
 **Total out of 40.** 35 and above: ship. 27 to 34: fix the weak dimensions. Below 27: not
 ready; say so. Any floor rule broken (SKILL.md) is a failure whatever the score.
@@ -50,14 +52,22 @@ Tag each finding: **P0** stops the visitor, **P1** breaks the floor or a standar
 an annoyance with a way round, **P3** polish. Give the page, the file and line, why it
 matters to the visitor, and the fix. Keep P3s few.
 
-## 3. Nielsen's ten heuristics
+## 3. Search and sharing
+
+Search the page as a stranger would. Would a search for its name find it: is the name in
+the title and the `h1`? Would a search for what it offers find it: are those words in the
+visible text? Does the structured data parse and say only what the page shows? Is there a
+canonical address, a sitemap, a `robots.txt`? Paste the address into a message: does the
+preview (title, description, image) say what the page says today?
+
+## 4. Nielsen's ten heuristics
 
 One pass, one line each where there is a problem: visibility of system status; match with
 the real world; user control and freedom; consistency and standards; error prevention;
 recognition rather than recall; flexibility and efficiency; aesthetic and minimalist
 design; help recognising and recovering from errors; help and documentation.
 
-## 4. Visit it as five people
+## 5. Visit it as five people
 
 - **Ten seconds, from a search result**: do I stay?
 - **On a phone, one hand, slow connection**: does it load, can I tap everything, do I
@@ -68,7 +78,7 @@ design; help recognising and recovering from errors; help and documentation.
 - **Trying to break it**: a 200-character name, an empty form, the back button, a
   refresh mid-form, JavaScript off, a narrow window, 400% zoom.
 
-## 5. Tells of a generic or generated page
+## 6. Tells of a generic or generated page
 
 Each one found is fixed or justified in the report.
 
@@ -114,7 +124,7 @@ Each one found is fixed or justified in the report.
 - Missing loading, empty and error states; a form that says "Thanks" and sends nothing.
 - `outline: none`.
 
-## 6. Delivery checklist
+## 7. Delivery checklist
 
 **Content**
 - [ ] What it is, who for, and the action on the first screen
@@ -152,7 +162,7 @@ Each one found is fixed or justified in the report.
 - [ ] No dark patterns; decline as clear as accept
 - [ ] No tracking without consent; no banner needed if there is none
 
-## 7. The report
+## 8. The report
 
 In this order:
 
@@ -160,7 +170,7 @@ In this order:
 2. The score table, ten dimensions with one line of evidence each, and the total.
 3. The fifteen floor rules, each: holds, broken (file and line), or could not tell.
 4. Findings, most serious first, tagged P0 to P3, twelve at most.
-5. What the heuristics and the five visitors turned up that the findings do not already say.
+5. What search, sharing, the heuristics and the five visitors turned up that the findings do not already say.
 6. The generic-page tells found.
 7. Defaults the project overrides by decision, with where it was decided.
 8. What is missing because only the site's owner can supply it (a rate, an outcome, a source for a number).
